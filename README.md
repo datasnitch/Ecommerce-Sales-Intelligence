@@ -1,203 +1,465 @@
-# E-Commerce Sales Intelligence Platform
 
-**MSc Data Science & Big Data Analytics — Mini Project**
+<!-- ==========================================================
+ E-COMMERCE SALES INTELLIGENCE PLATFORM
+ Python | SQL | Flask | SQLite | Machine Learning
+ Theme: Midnight Navy | Electric Blue | Teal
+=========================================================== -->
 
-**Name:** Akash Jadhav  
-**University:** MIT World Peace University, Pune
+<!-- ========================= HEADER ========================= -->
 
-An end-to-end **E-Commerce Sales Intelligence and Analytics Platform** built using **Python, SQL, SQLite, Flask, Pandas, Scikit-learn, Matplotlib, HTML, and CSS**.
+<div align="center">
 
-The platform analyzes customer, order, product, category, and sales data and presents the results through an interactive web dashboard. It also uses **Linear Regression** to forecast product sales for the next three months.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081225,30:123C78,65:2563EB,100:0891B2&height=230&section=header&text=E-COMMERCE%20SALES%20INTELLIGENCE&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20SQL%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=60&animation=twinkling"/>
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2600&pause=900&color=36D6E7&center=true&vCenter=true&width=750&lines=Turning+E-Commerce+Data+Into+Insights;Analyzing+Customers+%26+Product+Performance;SQL+Analytics+%7C+Machine+Learning;Forecasting+Future+Product+Sales" alt="Animated project tagline"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/datasnitch/Ecommerce-Sales-Intelligence">GitHub Repository</a> |
+<a href="https://github.com/datasnitch">Author Profile</a> |
+<a href="https://akash-jadhavportfolio.netlify.app/">Portfolio</a>
+
+<br/>
+
+**M.Sc. Data Science & Big Data Analytics | MIT World Peace University, Pune**
+
+</div>
 
 ---
 
-## 📌 Project Overview
+## 01 | PROJECT OVERVIEW
 
-The E-Commerce Sales Intelligence Platform is designed to convert raw e-commerce transaction data into meaningful business insights.
+The **E-Commerce Sales Intelligence Platform** is an end-to-end data analytics and business intelligence application developed using Python, SQL, SQLite and Flask.
 
-The system provides:
+The platform transforms structured e-commerce transaction data into meaningful business insights through database queries, data processing, visualization and machine learning.
 
-- Sales and revenue analysis
-- Customer and order analysis
-- Product performance analysis
-- Category-wise revenue analysis
-- Monthly sales trends
-- Top-selling product analysis
-- Product-level sales forecasting
-- Interactive dashboard visualization
+It analyzes customer activity, order trends, product performance, category revenue and sales patterns through an interactive web dashboard.
+
+The project also implements **Linear Regression** to forecast product sales for the next three months using historical monthly sales data.
+
+### Project Highlights
+
+| Area | Implementation |
+|---|---|
+| Data Management | SQLite relational database |
+| Data Analysis | Python, Pandas and SQL |
+| Business Intelligence | Flask-based dashboard |
+| Data Visualization | Matplotlib |
+| Machine Learning | Scikit-learn |
+| Forecasting | Linear Regression |
+| Forecast Horizon | Next 3 months |
 
 ---
 
-## 🎯 Objectives
+## 02 | PROJECT OBJECTIVES
 
-The main objectives of this project are:
+The main objectives are:
 
 1. Analyze e-commerce sales and transaction data.
 2. Identify top-performing products and categories.
-3. Analyze monthly revenue and order trends.
-4. Understand product sales performance.
+3. Understand monthly revenue and order trends.
+4. Analyze customer and product performance.
 5. Generate business insights using SQL queries.
 6. Forecast future product sales using Machine Learning.
 7. Present analytical results through a web-based dashboard.
 
 ---
 
-## 🚀 Key Features
+## 03 | KEY FEATURES
 
-### 📊 Sales Dashboard
+<div align="center">
 
-The dashboard provides important KPIs including:
+<img src="https://img.shields.io/badge/DATA-ANALYTICS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL-INSIGHTS-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/MACHINE-LEARNING-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/FLASK-DASHBOARD-0F766E?style=flat-square"/>
+
+</div>
+
+### Sales Intelligence Dashboard
+
+Displays business KPIs:
 
 - Total Customers
 - Total Orders
 - Total Revenue
 - Total Products
 
-### 📈 Monthly Sales Analysis
+### Monthly Sales Analysis
 
 Analyzes monthly:
 
-- Revenue
-- Number of Orders
-- Sales trends
+- Revenue trends
+- Number of orders
+- Sales performance
+- Changes in business activity
 
-### 🛍️ Category Performance
+### Category Performance Analysis
 
-Displays category-wise:
+Provides category-wise:
 
-- Units Sold
-- Revenue
+- Units sold
+- Revenue generated
 - Revenue contribution
+- Category performance comparison
 
-### 🏆 Top 10 Best-Selling Products
+### Top 10 Best-Selling Products
 
-Identifies the top 10 products based on revenue.
+Ranks products based on revenue.
 
-The table includes:
+The analysis includes:
 
-- Product
+- Product name
 - Category
-- Units Sold
+- Units sold
 - Revenue
-- Rank
+- Ranking
 
-### 🔮 Sales Forecasting
+### Product Sales Forecasting
 
-The project uses **Linear Regression** to forecast product sales for the next 3 months.
+Uses Linear Regression to predict future product sales for the next three months.
 
-**Example Product:** Books Product 107
+**Example:** Books Product 107.
 
-The model uses historical monthly sales data and predicts future units sold.
+### Forecast Visualization
 
-### 📉 Forecast Visualization
+Displays:
 
-The system generates a graph containing:
-
-- Historical Sales
-- Forecast Sales
-- Monthly sales trend
-- Next 3-month prediction
+- Historical sales
+- Forecasted sales
+- Monthly sales trends
+- Three-month prediction
 
 ---
 
-## 🧠 Machine Learning
+## 04 | APPLICATION WORKFLOW
 
-### Algorithm Used
+<div align="center">
 
-**Linear Regression**
+<table align="center" width="90%">
+<tr>
+<td align="center">
 
-The model uses the **month number** as the independent variable and **units sold** as the dependent variable.
+<img src="https://img.shields.io/badge/01-2563EB?style=for-the-badge"/>
 
-### Input
+**E-COMMERCE DATA**
 
-Historical monthly product sales.
+Customers · Products · Orders · Order Items
 
-### Output
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
 
-Predicted sales for the next 3 months.
+<img src="https://img.shields.io/badge/02-2563EB?style=for-the-badge"/>
 
-### Example
+**SQLITE DATABASE**
 
-```text
-Historical Sales
-2026-01 → 31
-2026-02 → 32
-2026-03 → 45
-2026-04 → 53
-...
+Store and manage structured transaction data
 
-Forecast
-Future Month 1 → 24
-Future Month 2 → 22
-Future Month 3 → 21
-```
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/03-6D28D9?style=for-the-badge"/>
+
+**DATA PROCESSING**
+
+Python · Pandas · SQL
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/04-6D28D9?style=for-the-badge"/>
+
+**DATA ANALYSIS**
+
+Revenue · Orders · Customers · Products · Categories
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/05-0891B2?style=for-the-badge"/>
+
+**MACHINE LEARNING**
+
+Linear Regression · Product Sales Forecasting
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/06-0F766E?style=for-the-badge"/>
+
+**FLASK WEB APPLICATION**
+
+Interactive Dashboard · Business Visualizations
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/07-0F766E?style=for-the-badge"/>
+
+**BUSINESS INTELLIGENCE**
+
+Actionable Insights · Sales Performance · Forecast Results
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
-## 🗄️ Database
+## 05 | SYSTEM ARCHITECTURE
 
-The project uses **SQLite** for storing and querying e-commerce data.
+<div align="center">
 
-### Main Tables
+<table align="center" width="95%">
+<tr>
+<td align="center">
+
+**DATA SOURCES**
+
+Customers · Products · Orders · OrderItems
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+**DATABASE LAYER**
+
+SQLite · Relational Tables · SQL Queries
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+**ANALYTICS LAYER**
+
+Python · Pandas · Data Aggregation
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+**MACHINE LEARNING LAYER**
+
+Scikit-learn · Linear Regression
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+**VISUALIZATION LAYER**
+
+Matplotlib · Forecast Charts
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center">
+
+**APPLICATION LAYER**
+
+Flask · HTML · CSS · Dashboard
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 06 | DATABASE DESIGN
+
+The project uses **SQLite** to store and query structured e-commerce data.
+
+### Main Database Tables
+
+| Table | Description |
+|---|---|
+| Customers | Customer information |
+| Products | Product names, categories and details |
+| Orders | Customer orders and transaction information |
+| OrderItems | Products, quantities and purchase prices within orders |
+
+### Database Relationships
 
 ```text
-Customers
-Products
-Orders
-OrderItems
+                  CUSTOMERS
+                      |
+                      | 1 : Many
+                      |
+                      v
+                    ORDERS
+                      |
+                      | 1 : Many
+                      |
+                      v
+                  ORDER ITEMS
+                      ^
+                      |
+                      | Many : 1
+                      |
+                   PRODUCTS
 ```
 
-### Database Relationship
+### SQL Analysis
 
-```text
-Customers
-    │
-    │ customer_id
-    ▼
-Orders
-    │
-    │ order_id
-    ▼
-OrderItems
-    │
-    │ product_id
-    ▼
-Products
-```
-
-SQL is used to perform analysis such as:
+SQL queries are used to calculate:
 
 - Total customers
 - Total orders
 - Total revenue
 - Total products
 - Monthly revenue
-- Monthly orders
+- Monthly order counts
 - Category-wise revenue
 - Product sales
-- Top 10 products
+- Top-performing products
+
+Database file:
+
+```text
+data/ecommerce.db
+```
 
 ---
 
-## 🛠️ Technologies Used
+## 07 | TECHNOLOGY STACK
 
-| Technology | Purpose |
+### Programming Language
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+
+</div>
+
+### Data Analysis & Machine Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+
+</div>
+
+### Database & Backend
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=sqlite,flask&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge"/>
+
+</div>
+
+### Frontend & Development Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
+
+</div>
+
+---
+
+## 08 | MACHINE LEARNING & SALES FORECASTING
+
+### Algorithm Used
+
+**Linear Regression — Scikit-learn**
+
+The forecasting model uses:
+
+| Variable | Description |
 |---|---|
-| **Python** | Main programming language |
-| **SQL** | Data querying and analysis |
-| **SQLite** | Database management |
-| **Pandas** | Data processing and analysis |
-| **Scikit-learn** | Machine Learning |
-| **Linear Regression** | Sales forecasting |
-| **Matplotlib** | Forecast visualization |
-| **Flask** | Web application |
-| **HTML** | Dashboard structure |
-| **CSS** | Dashboard styling |
-| **Git & GitHub** | Version control |
+| Independent Variable (X) | Month number |
+| Dependent Variable (Y) | Units sold |
+
+The model learns a linear relationship between historical month numbers and product sales to estimate future values.
+
+### Forecasting Process
+
+1. Connect to the SQLite database.
+2. Retrieve historical monthly product sales.
+3. Prepare the forecasting dataset.
+4. Train a Linear Regression model.
+5. Predict sales for the next three months.
+6. Generate forecast visualizations.
+7. Save forecast outputs.
+
+### Example: Product 107
+
+The original project notes include the following illustrative forecast output:
+
+```text
+Forecasted Product Sales
+
+Future Month 1 → 24 units
+Future Month 2 → 22 units
+Future Month 3 → 21 units
+```
+
+Actual forecast values depend on the underlying database and forecasting script.
+
+### Model Visualization
+
+The project includes these forecast charts:
+
+**Overall Sales Forecast**
+
+![Sales Forecast](sales_forecast.png)
+
+**Product 107 Forecast**
+
+![Product 107 Forecast](product_107_forecast.png)
+
+> **Forecasting note:** Linear Regression using month number as the independent variable is a baseline forecasting approach. Its predictions should be evaluated against held-out historical data before being used for business planning. No verified accuracy metric is currently reported here.
 
 ---
 
-## 📁 Project Structure
+## 09 | PROJECT STRUCTURE
 
 ```text
 Ecommerce-Sales-Intelligence/
@@ -212,122 +474,104 @@ Ecommerce-Sales-Intelligence/
 │   └── queries.sql
 │
 ├── static/
-│   ├── forecast_data.json
-│   ├── product_107_forecast.png
-│   └── sales_forecast.png
+│   └── forecast_data.json
 │
 ├── templates/
 │   └── dashboard.html
 │
 ├── app.py
-├── README.md
-└── .gitignore
+│
+├── product_107_forecast.png
+├── sales_forecast.png
+│
+├── .gitignore
+└── README.md
 ```
 
 ---
 
-## ⚙️ Installation
+## 10 | INSTALLATION & SETUP
 
-### 1. Clone the Repository
+### Prerequisites
+
+- Python 3.x
+- Git
+- pip
+- A modern web browser
+
+### Step 1 | Clone the repository
 
 ```bash
 git clone https://github.com/datasnitch/Ecommerce-Sales-Intelligence.git
-```
 
-```bash
 cd Ecommerce-Sales-Intelligence
 ```
 
-### 2. Create Virtual Environment
-
-```bash
-python3 -m venv .venv
-```
-
-Activate the environment:
+### Step 2 | Create a virtual environment
 
 **macOS / Linux**
 
 ```bash
+python3 -m venv .venv
+
 source .venv/bin/activate
 ```
 
-**Windows**
+**Windows PowerShell**
 
-```bash
-.venv\Scripts\activate
+```powershell
+py -m venv .venv
+
+.venv\Scripts\Activate.ps1
 ```
 
-### 3. Install Dependencies
+### Step 3 | Install dependencies
 
 ```bash
+python -m pip install --upgrade pip
+
 pip install flask pandas matplotlib scikit-learn
 ```
 
----
+SQLite is included with standard Python installations through the `sqlite3` module.
 
-## ▶️ Run the Application
-
-Start the Flask application:
+### Step 4 | Run the dashboard
 
 ```bash
 python app.py
 ```
 
-Then open:
+### Step 5 | Open the application
 
 ```text
 http://127.0.0.1:5000
 ```
 
-The E-Commerce Sales Intelligence dashboard will be displayed in the browser.
+The E-Commerce Sales Intelligence dashboard will open in your browser.
 
 ---
 
-## 🔮 Run Sales Forecasting
+## 11 | RUN SALES FORECASTING
 
-To generate the product sales forecast:
+Execute the forecasting script:
 
 ```bash
 python analysis/sales_forecasting.py
 ```
 
-The script:
+The script performs the following operations:
 
 1. Connects to the SQLite database.
 2. Retrieves monthly product sales.
 3. Prepares the Machine Learning dataset.
 4. Trains the Linear Regression model.
-5. Predicts the next 3 months.
-6. Generates the forecast graph.
-7. Saves the graph in the `static` directory.
+5. Predicts the next three months.
+6. Generates the forecast visualizations.
+7. Saves the forecast outputs.
 
 ---
 
-## 📊 Dashboard Sections
-
-The dashboard contains:
-
-```text
-E-Commerce Sales Intelligence
-│
-├── Total Customers
-├── Total Orders
-├── Total Revenue
-├── Total Products
-│
-├── Monthly Revenue
-├── Revenue by Category
-├── Monthly Orders
-│
-├── Sales Forecast
-│
-└── Top 10 Best-Selling Products
-```
-
----
-
-## 🔍 Key SQL Analysis
+## 12 | KEY SQL QUERIES
 
 ### Revenue by Category
 
@@ -342,7 +586,7 @@ GROUP BY p.category
 ORDER BY revenue DESC;
 ```
 
-### Top 10 Products
+### Top 10 Best-Selling Products
 
 ```sql
 SELECT
@@ -362,7 +606,7 @@ ORDER BY revenue DESC
 LIMIT 10;
 ```
 
-### Monthly Sales
+### Monthly Sales Analysis
 
 ```sql
 SELECT
@@ -376,57 +620,86 @@ ORDER BY month;
 
 ---
 
-## 💡 Business Insights
+## 13 | DASHBOARD SECTIONS
 
-The platform can help answer questions such as:
+The Flask application brings together the following analytical components:
 
-- What is the total revenue?
-- How many orders have been placed?
-- Which categories generate the most revenue?
-- Which products are selling the most?
-- How are monthly sales changing?
-- What are the expected sales for a product in the next 3 months?
-
----
-
-## 🔮 Future Enhancements
-
-Possible future improvements include:
-
-- Advanced time-series forecasting
-- Forecasting for multiple products
-- Customer segmentation
-- Customer Lifetime Value analysis
-- Sales anomaly detection
-- Product recommendation system
-- Interactive dashboard filters
-- Automated business reports
-- Cloud deployment
+| Dashboard Section | Business Purpose |
+|---|---|
+| KPI Cards | Monitor total customers, orders, products and revenue |
+| Monthly Revenue | Understand revenue trends |
+| Revenue by Category | Compare category performance |
+| Monthly Orders | Monitor transaction activity |
+| Sales Forecast | Explore future product sales predictions |
+| Top 10 Products | Identify high-performing products |
 
 ---
 
-## 👨‍💻 Author
+## 14 | BUSINESS INSIGHTS
 
-**Akash Jadhav**
+The platform helps answer important business questions:
 
-**MSc Data Science & Big Data Analytics**  
-**MIT World Peace University, Pune**
+- What is the total revenue generated?
+- How many customers and orders are recorded?
+- Which product categories contribute the most revenue?
+- Which products generate the highest sales?
+- How are monthly revenue and order volumes changing?
+- What are the forecasted sales of a selected product?
+- Which products and categories show stronger performance?
 
-### GitHub
-
-https://github.com/datasnitch
-
----
-
-## 📄 Project Information
-
-**Project:** E-Commerce Sales Intelligence Platform  
-**Program:** MSc Data Science & Big Data Analytics  
-**Project Type:** Mini Project  
-**Academic Institution:** MIT World Peace University, Pune
+These insights can support product planning, inventory decisions and business performance monitoring.
 
 ---
 
-## 📜 License
+## 15 | FUTURE ENHANCEMENTS
 
-This project is developed for **academic and educational purposes**.
+- [ ] Advanced time-series forecasting.
+- [ ] Forecasting for multiple products.
+- [ ] Customer segmentation.
+- [ ] Customer Lifetime Value analysis.
+- [ ] Sales anomaly detection.
+- [ ] Product recommendation system.
+- [ ] Interactive dashboard filters.
+- [ ] Automated business reports.
+- [ ] Cloud deployment.
+- [ ] Database-backed customer analytics.
+
+---
+
+## 16 | AUTHOR & PROJECT INFORMATION
+
+<div align="center">
+
+**AKASH JADHAV**
+
+M.Sc. Data Science & Big Data Analytics  
+MIT World Peace University, Pune
+
+<br/>
+
+<img src="https://img.shields.io/badge/PROJECT-E--COMMERCE%20SALES%20INTELLIGENCE-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT%20TYPE-MINI%20PROJECT-0891B2?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://github.com/datasnitch">
+<img src="https://img.shields.io/badge/GITHUB-datasnitch-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/akash-jadhav6815/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://akash-jadhavportfolio.netlify.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E9AA7,35:2563EB,70:174EA6,100:081225&height=130&section=footer&animation=twinkling"/>
+
+**E-COMMERCE SALES INTELLIGENCE PLATFORM**
+
+*Turning Transaction Data Into Business Insights.*
+
+</div>
